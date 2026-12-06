@@ -1,0 +1,5 @@
+feature_id,x_pixel,y_pixel,classification
+1,164,146,CRATER
+2,161,179,UNCERTAIN
+3,162,146,BOULDER_CANDIDATE
+4,152,146,CRATER

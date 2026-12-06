@@ -1,0 +1,26 @@
+scenario,site,rank,score
+Balanced,Mons Mouton,1,0.977273
+Balanced,Mons Mouton Plateau,2,0.618866
+Balanced,Nobile Rim 1,3,0.596941
+Balanced,Haworth,4,0.408196
+Balanced,Malapert Massif,5,0.195652
+Terrain Priority,Mons Mouton,1,0.986364
+Terrain Priority,Nobile Rim 1,2,0.579664
+Terrain Priority,Haworth,3,0.514423
+Terrain Priority,Mons Mouton Plateau,4,0.46911
+Terrain Priority,Malapert Massif,5,0.313043
+Illumination Priority,Mons Mouton,1,0.981818
+Illumination Priority,Mons Mouton Plateau,2,0.659799
+Illumination Priority,Nobile Rim 1,3,0.559906
+Illumination Priority,Haworth,4,0.373616
+Illumination Priority,Malapert Massif,5,0.156522
+Communication Priority,Mons Mouton,1,0.963636
+Communication Priority,Mons Mouton Plateau,2,0.695093
+Communication Priority,Nobile Rim 1,3,0.641189
+Communication Priority,Haworth,4,0.35686
+Communication Priority,Malapert Massif,5,0.156522
+Roughness Priority,Mons Mouton,1,0.981818
+Roughness Priority,Mons Mouton Plateau,2,0.625479
+Roughness Priority,Nobile Rim 1,3,0.613465
+Roughness Priority,Haworth,4,0.410535
+Roughness Priority,Malapert Massif,5,0.156522

@@ -1,0 +1,11 @@
+model,site,mean_score,average_rank,rank_1_probability_percent,rank_1_count,rank_2_count,rank_3_count,rank_4_count,rank_5_count
+Model A,Haworth,49.6367,4.1654,0.0,0,1,597,7149,2253
+Model A,Malapert Massif,46.7015,4.7532,0.0,0,0,147,2174,7679
+Model A,Mons Mouton,62.0893,1.0847,91.53,9153,847,0,0,0
+Model A,Mons Mouton Plateau,55.9776,2.4161,8.47,847,4952,3462,671,68
+Model A,Nobile Rim 1,55.0026,2.5806,0.0,0,4200,5794,6,0
+Model B,Haworth,48.8101,3.7377,1.93,193,860,2317,4637,1993
+Model B,Malapert Massif,43.0494,4.6192,0.17,17,108,605,2206,7064
+Model B,Mons Mouton,63.2585,1.4997,65.32,6532,2267,909,256,36
+Model B,Mons Mouton Plateau,55.5083,2.6141,22.46,2246,2933,2076,1924,821
+Model B,Nobile Rim 1,55.3497,2.5293,10.12,1012,3832,4093,977,86

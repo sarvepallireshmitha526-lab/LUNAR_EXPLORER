@@ -1,0 +1,716 @@
+
+/* =====================================================
+   LUNAR EXPLORER
+   Mission Research Dashboard
+   Dark Navy + Cyan Scientific Theme
+===================================================== */
+
+
+/* 1. GLOBAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --background: #07111f;
+    --sidebar: #091525;
+    --card: #101f32;
+    --card-light: #142740;
+    --cyan: #4de3ed;
+    --blue: #3989ff;
+    --text: #eaf3ff;
+    --muted: #91a5bd;
+    --border: rgba(255, 255, 255, 0.08);
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: "DM Sans", sans-serif;
+    overflow-x: hidden;
+}
+
+
+/* 2. SIDEBAR */
+
+.sidebar {
+    width: 255px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    background: var(--sidebar);
+    border-right: 1px solid var(--border);
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--cyan);
+    color: var(--cyan);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    font-size: 24px;
+    box-shadow: 0 0 15px rgba(77, 227, 237, 0.15);
+}
+
+.logo h2 {
+    font-family: "Orbitron", sans-serif;
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    font-size: 9px;
+    letter-spacing: 4px;
+    color: var(--cyan);
+}
+
+.sidebar-label {
+    margin-top: 55px;
+    margin-bottom: 20px;
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 2px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--muted);
+    padding: 14px 13px;
+    border-radius: 9px;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    transition: 0.3s;
+}
+
+.nav-link span {
+    font-size: 18px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: rgba(77, 227, 237, 0.10);
+    color: var(--cyan);
+    border-left: 3px solid var(--cyan);
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: var(--cyan);
+}
+
+.sidebar-bottom p {
+    color: var(--muted);
+    margin-top: 9px;
+    letter-spacing: 0;
+    font-size: 11px;
+}
+
+
+/* 3. STATUS INDICATOR */
+
+.status-dot {
+    display: inline-block;
+    height: 8px;
+    width: 8px;
+    background: #4ce6a0;
+    border-radius: 50%;
+    margin-right: 7px;
+    box-shadow: 0 0 10px #4ce6a0;
+}
+
+
+/* 4. MAIN CONTENT */
+
+.main-content {
+    margin-left: 255px;
+    padding: 0 40px;
+}
+
+
+/* 5. TOP BAR */
+
+.topbar {
+    height: 95px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+}
+
+.breadcrumb {
+    font-size: 9px;
+    color: var(--cyan);
+    letter-spacing: 2px;
+    margin-bottom: 7px;
+}
+
+.topbar h3 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.mission-status {
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 1px;
+    border: 1px solid var(--border);
+    padding: 10px 14px;
+    border-radius: 30px;
+}
+
+
+/* 6. HERO SECTION */
+
+.hero {
+    min-height: 460px;
+    margin-top: 35px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background:
+        radial-gradient(circle at 80% 40%, rgba(28, 88, 133, 0.23), transparent 40%),
+        linear-gradient(120deg, #10243b, #081625);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 55px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 540px;
+    z-index: 2;
+}
+
+.eyebrow {
+    color: var(--cyan);
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-family: "Orbitron", sans-serif;
+    font-size: clamp(27px, 3.3vw, 45px);
+    line-height: 1.35;
+    letter-spacing: 1px;
+}
+
+.hero h1 span {
+    color: var(--cyan);
+}
+
+.hero-description {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-top: 22px;
+    max-width: 470px;
+}
+
+.primary-button {
+    display: inline-block;
+    margin-top: 30px;
+    background: var(--cyan);
+    color: #06111d;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 15px 22px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.primary-button span {
+    margin-left: 12px;
+}
+
+
+/* 7. HERO MOON ILLUSTRATION */
+
+.hero-image {
+    width: 340px;
+    height: 340px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.moon {
+    width: 225px;
+    height: 225px;
+    border-radius: 50%;
+    background:
+        radial-gradient(circle at 30% 30%, #d8e4eb, #8899a7 48%, #394d61 75%, #172638);
+    box-shadow:
+        inset -25px -15px 40px rgba(0, 0, 0, 0.5),
+        0 0 55px rgba(77, 227, 237, 0.13);
+    position: relative;
+    overflow: hidden;
+}
+
+.moon::before,
+.moon::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(25, 42, 56, 0.20);
+}
+
+.moon::before {
+    width: 55px;
+    height: 55px;
+    top: 45px;
+    left: 55px;
+    box-shadow:
+        75px 70px 0 -10px rgba(25, 42, 56, 0.22),
+        -20px 110px 0 -15px rgba(25, 42, 56, 0.25);
+}
+
+.moon::after {
+    width: 35px;
+    height: 35px;
+    right: 40px;
+    top: 35px;
+    box-shadow: -80px 95px 0 -5px rgba(25, 42, 56, 0.18);
+}
+
+.orbit {
+    position: absolute;
+    border: 1px solid rgba(77, 227, 237, 0.25);
+    border-radius: 50%;
+    transform: rotate(-25deg);
+}
+
+.orbit-one {
+    width: 310px;
+    height: 115px;
+}
+
+.orbit-two {
+    width: 350px;
+    height: 155px;
+    transform: rotate(55deg);
+}
+
+.moon-label {
+    position: absolute;
+    bottom: -5px;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--cyan);
+}
+
+
+/* 8. STATISTICS CARDS */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+    margin-top: 25px;
+}
+
+.stat-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 23px;
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--cyan);
+}
+
+.stat-card p {
+    font-size: 9px;
+    color: var(--muted);
+    letter-spacing: 1.5px;
+}
+
+.stat-card h2 {
+    font-family: "Orbitron", sans-serif;
+    color: var(--cyan);
+    font-size: 27px;
+    margin: 17px 0 10px;
+}
+
+.stat-card span {
+    font-size: 10px;
+    color: var(--muted);
+}
+
+.highlight-card {
+    background: linear-gradient(130deg, #123449, #102238);
+}
+
+.highlight-card h2 {
+    font-size: 18px;
+}
+
+
+/* 9. GENERAL CONTENT SECTIONS */
+
+.content-section {
+    margin-top: 65px;
+    scroll-margin-top: 30px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-family: "Orbitron", sans-serif;
+    font-size: 21px;
+    font-weight: 500;
+}
+
+.section-tag {
+    font-size: 9px;
+    color: var(--cyan);
+    letter-spacing: 1.5px;
+    border: 1px solid rgba(77, 227, 237, 0.25);
+    padding: 9px 12px;
+    border-radius: 5px;
+}
+
+
+/* 10. CANDIDATE SITE CARDS */
+
+.site-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.site-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    padding: 25px;
+    min-height: 140px;
+    transition: 0.3s;
+}
+
+.site-card:hover {
+    border-color: var(--cyan);
+    transform: translateY(-4px);
+}
+
+.site-number {
+    font-size: 9px;
+    color: var(--cyan);
+    letter-spacing: 1.5px;
+}
+
+.site-card h3 {
+    font-size: 17px;
+    margin-top: 18px;
+}
+
+.site-card p {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 9px;
+    line-height: 1.5;
+}
+
+.site-card.recommended {
+    background: linear-gradient(140deg, #12364a, #102338);
+    border-color: rgba(77, 227, 237, 0.5);
+}
+
+
+/* 11. CHART CARDS */
+
+.chart-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 28px;
+}
+
+.chart-heading h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.chart-heading p {
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+.chart-container {
+    position: relative;
+    width: 100%;
+    height: 330px;
+}
+
+
+/* 12. RESULT PANEL */
+
+.result-panel {
+    background:
+        radial-gradient(circle at 85% 50%, rgba(77, 227, 237, 0.12), transparent 35%),
+        var(--card);
+    border: 1px solid rgba(77, 227, 237, 0.3);
+    border-radius: 14px;
+    padding: 35px;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 25px;
+    align-items: center;
+}
+
+.result-panel h2 {
+    font-family: "Orbitron", sans-serif;
+    color: var(--cyan);
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+.result-panel p:not(.eyebrow) {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.probability {
+    border-left: 1px solid var(--border);
+    padding-left: 25px;
+}
+
+.probability span {
+    font-size: 9px;
+    color: var(--muted);
+    letter-spacing: 1px;
+}
+
+.probability h3 {
+    color: var(--cyan);
+    font-family: "Orbitron", sans-serif;
+    font-size: 27px;
+    margin: 13px 0;
+}
+
+
+/* 13. METHODOLOGY */
+
+.method-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 17px;
+}
+
+.method-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    padding: 27px;
+}
+
+.method-card h3 {
+    font-size: 14px;
+    margin-bottom: 13px;
+    color: var(--cyan);
+}
+
+.method-card p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* 14. FOOTER */
+
+footer {
+    margin-top: 80px;
+    padding: 30px 0;
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+footer p,
+footer > span {
+    font-size: 9px;
+    color: var(--muted);
+    letter-spacing: 1px;
+}
+
+
+/* 15. RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+
+    .sidebar {
+        width: 210px;
+    }
+
+    .main-content {
+        margin-left: 210px;
+        padding: 0 25px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        padding: 35px;
+    }
+
+    .hero-image {
+        width: 260px;
+        transform: scale(0.85);
+    }
+}
+
+
+@media (max-width: 750px) {
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+
+    .sidebar-label,
+    .sidebar-bottom {
+        display: none;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        margin-top: 20px;
+    }
+
+    .nav-link {
+        padding: 9px;
+        font-size: 10px;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 0 16px;
+    }
+
+    .topbar {
+        height: auto;
+        padding: 22px 0;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px 22px;
+    }
+
+    .hero-image {
+        align-self: center;
+        margin-top: 25px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .site-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .result-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .probability {
+        border-left: none;
+        border-top: 1px solid var(--border);
+        padding: 20px 0 0;
+    }
+
+    .method-grid {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+
+@media (max-width: 450px) {
+
+    .stats-grid,
+    .site-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .chart-card {
+        padding: 17px;
+    }
+
+    .chart-container {
+        height: 270px;
+    }
+
+}

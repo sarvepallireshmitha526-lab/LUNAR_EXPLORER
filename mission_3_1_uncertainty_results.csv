@@ -1,0 +1,6 @@
+site,mean_score,rank_1_probability_percent,rank_1_count,rank_2_count,rank_3_count,rank_4_count,rank_5_count
+Mons Mouton,0.84854,86.47,8647,1196,145,12,0
+Mons Mouton Plateau,0.62275,11.64,1164,5252,2731,829,24
+Nobile Rim 1,0.54987,1.83,183,3321,5685,785,26
+Haworth,0.37276,0.06,6,227,1338,6836,1593
+Malapert Massif,0.2092,0.0,0,4,101,1538,8357

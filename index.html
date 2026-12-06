@@ -1,0 +1,535 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LUNAR EXPLORER | Research Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Orbitron:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">☾</div>
+
+            <div>
+                <h2>LUNAR</h2>
+                <span>EXPLORER</span>
+            </div>
+        </div>
+
+        <p class="sidebar-label">RESEARCH NAVIGATION</p>
+
+        <nav>
+            <a href="#overview" class="nav-link">◈ Overview</a>
+            <a href="#sites" class="nav-link">◎ Candidate Sites</a>
+            <a href="#models" class="nav-link">◫ Model Comparison</a>
+            <a href="#sensitivity" class="nav-link">⌁ Sensitivity</a>
+            <a href="#uncertainty" class="nav-link">◉ Uncertainty</a>
+            <a href="#stability" class="nav-link">✧ Ranking Stability</a>
+            <a href="#methodology" class="nav-link">▤ Methodology</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <span class="status-dot"></span>
+            RESEARCH SYSTEM
+
+            <p>Mission 3.4 · Analysis Complete</p>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content">
+
+        <!-- TOP BAR -->
+
+        <header class="topbar">
+
+            <div>
+                <p class="breadcrumb">SPACE RESEARCH / LUNAR SOUTH POLE</p>
+                <h3>Landing Site Suitability Analysis</h3>
+            </div>
+
+            <div class="mission-status">
+                <span class="status-dot"></span>
+                RESEARCH DASHBOARD
+            </div>
+
+        </header>
+
+
+        <!-- OVERVIEW -->
+
+        <section class="hero" id="overview">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">LUNAR EXPLORATION RESEARCH PROJECT</p>
+
+                <h1>
+                    EXPLORING THE
+                    <span>LUNAR SOUTH POLE</span>
+                </h1>
+
+                <p class="hero-description">
+                    A comparative multi-criteria research study evaluating
+                    five candidate lunar landing regions through terrain
+                    analysis, illumination, Earth visibility, roughness,
+                    uncertainty and ranking stability.
+                </p>
+
+                <a href="#sites" class="primary-button">
+                    EXPLORE RESEARCH
+                    <span>→</span>
+                </a>
+
+            </div>
+
+
+            <div class="hero-image">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="moon"></div>
+
+                <p class="moon-label">LUNAR SOUTH POLE</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <p>STUDY LOCATIONS</p>
+                <h2>05</h2>
+                <span>Candidate landing regions</span>
+            </div>
+
+            <div class="stat-card">
+                <p>COMPARATIVE MODELS</p>
+                <h2>02</h2>
+                <span>Model A and Model B</span>
+            </div>
+
+            <div class="stat-card">
+                <p>UNCERTAINTY SIMULATIONS</p>
+                <h2>10K</h2>
+                <span>Monte Carlo iterations</span>
+            </div>
+
+            <div class="stat-card highlight-card">
+                <p>TOP-RANKED CANDIDATE</p>
+                <h2>Mons Mouton</h2>
+                <span>Across five weight scenarios</span>
+            </div>
+
+        </section>
+
+
+        <!-- CANDIDATE SITES -->
+
+        <section class="content-section" id="sites">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">RESEARCH LOCATIONS</p>
+                    <h2>Candidate Landing Sites</h2>
+                </div>
+
+                <span class="section-tag">FIVE STUDY REGIONS</span>
+
+            </div>
+
+
+            <div class="site-grid">
+
+                <div class="site-card">
+                    <span class="site-number">SITE 01</span>
+                    <h3>Haworth</h3>
+                    <p>Lunar south polar region</p>
+                </div>
+
+                <div class="site-card">
+                    <span class="site-number">SITE 02</span>
+                    <h3>Malapert Massif</h3>
+                    <p>Lunar south polar region</p>
+                </div>
+
+                <div class="site-card recommended">
+                    <span class="site-number">SITE 03 · TOP RANKED</span>
+                    <h3>Mons Mouton</h3>
+                    <p>Highest-ranked candidate in all five weight scenarios</p>
+                </div>
+
+                <div class="site-card">
+                    <span class="site-number">SITE 04</span>
+                    <h3>Mons Mouton Plateau</h3>
+                    <p>Lunar south polar region</p>
+                </div>
+
+                <div class="site-card">
+                    <span class="site-number">SITE 05</span>
+                    <h3>Nobile Rim 1</h3>
+                    <p>Lunar south polar region</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MODEL COMPARISON -->
+
+        <section class="content-section" id="models">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">MISSION 3.3</p>
+                    <h2>Comparative Model Analysis</h2>
+                </div>
+
+                <span class="section-tag">MODEL A VS MODEL B</span>
+
+            </div>
+
+
+            <div class="chart-card">
+
+                <div class="chart-heading">
+                    <h3>Suitability Score Comparison</h3>
+
+                    <p>
+                        Comparison of baseline scores from both
+                        research models.
+                    </p>
+                </div>
+
+                <div class="chart-container">
+                    <canvas id="modelChart"></canvas>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- WEIGHT SENSITIVITY -->
+
+        <section class="content-section" id="sensitivity">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">MISSION 3.2</p>
+                    <h2>Weight Sensitivity Analysis</h2>
+                </div>
+
+                <span class="section-tag">FIVE SCENARIOS</span>
+
+            </div>
+
+
+            <div class="chart-card">
+
+                <div class="chart-heading">
+                    <h3>Candidate Ranking Across Scenarios</h3>
+
+                    <p>
+                        How candidate rankings change when evaluation
+                        priorities and weights are modified.
+                    </p>
+                </div>
+
+                <div class="chart-container">
+                    <canvas id="sensitivityChart"></canvas>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- UNCERTAINTY -->
+
+        <section class="content-section" id="uncertainty">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">MISSION 3.3.1</p>
+                    <h2>Model-Based Uncertainty</h2>
+                </div>
+
+                <span class="section-tag">10,000 SIMULATIONS</span>
+
+            </div>
+
+
+            <div class="chart-card">
+
+                <div class="chart-heading">
+                    <h3>First-Place Ranking Probability</h3>
+
+                    <p>
+                        Percentage of simulations in which each
+                        candidate achieved rank one.
+                    </p>
+                </div>
+
+                <div class="chart-container">
+                    <canvas id="uncertaintyChart"></canvas>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RANKING STABILITY -->
+
+        <section class="content-section" id="stability">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">MISSION 3.4</p>
+                    <h2>Integrated Ranking Stability</h2>
+                </div>
+
+                <span class="section-tag">COMBINED EVIDENCE</span>
+
+            </div>
+
+
+            <div class="result-panel">
+
+                <div>
+                    <p class="eyebrow">MOST CONSISTENT TOP CANDIDATE</p>
+
+                    <h2>Mons Mouton</h2>
+
+                    <p>
+                        Mons Mouton ranked first in all five weight
+                        sensitivity scenarios and maintained the
+                        strongest first-place performance across
+                        both uncertainty models.
+                    </p>
+                </div>
+
+
+                <div class="probability">
+
+                    <span>MODEL A FIRST-PLACE FREQUENCY</span>
+
+                    <h3>91.53%</h3>
+
+                    <p>10,000 simulations</p>
+
+                </div>
+
+
+                <div class="probability">
+
+                    <span>MODEL B FIRST-PLACE FREQUENCY</span>
+
+                    <h3>65.32%</h3>
+
+                    <p>10,000 simulations</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="chart-card" style="margin-top: 20px;">
+
+                <div class="chart-heading">
+                    <h3>Average Rank Comparison</h3>
+
+                    <p>
+                        Weight scenario average rank compared with
+                        Model A and Model B uncertainty average ranks.
+                        Lower rank values indicate better positions.
+                    </p>
+                </div>
+
+                <div class="chart-container">
+                    <canvas id="stabilityChart"></canvas>
+                </div>
+
+            </div>
+
+
+            <!-- STABILITY TABLE -->
+
+            <div class="chart-card" style="margin-top: 20px;">
+
+                <div class="chart-heading">
+                    <h3>Integrated Research Results</h3>
+
+                    <p>
+                        Summary of ranking stability across the
+                        independent evaluation methods.
+                    </p>
+                </div>
+
+
+                <div style="overflow-x: auto;">
+
+                    <table style="width: 100%; border-collapse: collapse; text-align: left;">
+
+                        <thead>
+                            <tr>
+                                <th style="padding: 13px;">Candidate</th>
+                                <th style="padding: 13px;">Scenario Avg Rank</th>
+                                <th style="padding: 13px;">Model A Avg Rank</th>
+                                <th style="padding: 13px;">Model B Avg Rank</th>
+                                <th style="padding: 13px;">Model A Top 3 %</th>
+                                <th style="padding: 13px;">Model B Top 3 %</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="stabilityTableBody"></tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- METHODOLOGY -->
+
+        <section class="content-section" id="methodology">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">RESEARCH FRAMEWORK</p>
+                    <h2>Methodology</h2>
+                </div>
+
+                <span class="section-tag">PROJECT APPROACH</span>
+
+            </div>
+
+
+            <div class="method-grid">
+
+                <div class="method-card">
+                    <h3>01 · Terrain Evaluation</h3>
+
+                    <p>
+                        Slope and surface roughness measurements
+                        are used to compare terrain characteristics
+                        across the five candidate regions.
+                    </p>
+                </div>
+
+
+                <div class="method-card">
+                    <h3>02 · Illumination and Communication</h3>
+
+                    <p>
+                        Sunlight availability and Earth visibility
+                        are considered as additional site
+                        suitability factors.
+                    </p>
+                </div>
+
+
+                <div class="method-card">
+                    <h3>03 · Comparative Models</h3>
+
+                    <p>
+                        Model A evaluates slope, sunlight and Earth
+                        visibility. Model B additionally includes
+                        a roughness component.
+                    </p>
+                </div>
+
+
+                <div class="method-card">
+                    <h3>04 · Uncertainty and Stability</h3>
+
+                    <p>
+                        Monte Carlo simulations and weight sensitivity
+                        scenarios evaluate how robust candidate
+                        rankings are to changes in input assumptions.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCIENTIFIC DISCLAIMER -->
+
+        <section class="content-section">
+
+            <div class="method-card">
+
+                <h3>Scientific Interpretation</h3>
+
+                <p>
+                    The scores and probabilities presented in this
+                    dashboard are comparative outputs of the
+                    implemented research models. They do not
+                    represent actual landing success probabilities,
+                    certified landing safety assessments or
+                    operational mission recommendations.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <p>LUNAR EXPLORER · RESEARCH PROJECT</p>
+
+            <span>
+                LUNAR SOUTH POLE · MISSION 3.4
+            </span>
+
+        </footer>
+
+    </main>
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

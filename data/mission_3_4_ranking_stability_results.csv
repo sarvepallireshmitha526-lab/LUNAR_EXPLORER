@@ -1,0 +1,6 @@
+site,scenario_average_rank,scenario_first_place_count,scenario_top_three_count,model_a_baseline_rank,model_b_baseline_rank,model_a_baseline_score,model_b_baseline_score,model_a_uncertainty_average_rank,model_b_uncertainty_average_rank,model_a_first_place_probability,model_b_first_place_probability,model_a_top_three_probability,model_b_top_three_probability
+Haworth,3.8,0,1,4,4,49.6333,48.715,4.1654,3.7377,0.0,1.93,5.98,33.7
+Malapert Massif,5.0,0,0,5,5,46.6667,39.9333,4.7532,4.6192,0.0,0.17,1.47,7.3
+Mons Mouton,1.0,5,5,1,1,62.1,67.85,1.0847,1.4997,91.53,65.32,100.0,97.08
+Mons Mouton Plateau,2.4,0,4,2,2,55.9667,57.2623,2.4161,2.6141,8.47,22.46,92.61,72.55
+Nobile Rim 1,2.8,0,5,3,3,55.0,56.9934,2.5806,2.5293,0.0,10.12,99.94,89.37
